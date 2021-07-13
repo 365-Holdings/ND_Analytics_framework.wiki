@@ -1,0 +1,3 @@
+Asset Permissions:
+* Ex
+* Ex
