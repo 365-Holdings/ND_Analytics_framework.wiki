@@ -81,7 +81,28 @@
 
 ### Lead Capture Goals
 * Lead Capture Shown
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Lead Capture Shown
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = Justuno
+>> * Action = Targeted Overlay
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
+
 * Lead Capture Submitted
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Lead Capture Submitted
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = Justuno
+>> * Action = Engagement - Incentivized Form
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
 
 ### Other Goals
 * Scroll Depth
