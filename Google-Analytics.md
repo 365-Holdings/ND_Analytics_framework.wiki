@@ -6,18 +6,25 @@
 
 > Any and all updates should be tested in a test environment for at least one business week. 
 
-### eCommerce Events - elevar enhanced ecommerce
+### eCommerce Events
 * product detail view
+> This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 * add to cart
+> This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 * checkout step - dl_begin_checkout
+> This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 * purchase
+> This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 
 ### Lead Capture Events
 * Targeted Overlay
+> This event is lives inside the Justuno Event category, and is automatically created via app
 * Engagement - Incentivized Form
+> This event is lives inside the Justuno Event category, and is automatically created via app
 
 ### Other Events
 * Scroll Report (10 percent, 25 percent, 50 percent, 75 percent, 90 percent)
+> These events were created manually in GTM inside of the Scroll Report event category
 * Enquire Survey Shown
 * Enquire Survey Submitted
 
