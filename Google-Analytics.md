@@ -140,8 +140,8 @@
 
 ### Channel Mapping
 |Channel Grouping |Rules |
-|------------------|-------|
-| Paid Social     | source = facebook & medium = CPM |
+|-----------------|------|
+|Paid Social     | source = facebook & medium = CPM |
 |Other Social |source=facebook, m.facebook.com , ticktock, etc. |
 |Paid Branded Search |source=google or bing and campaign name contains "brand" |
 |Paid Generic Search |source=google or bing and campaign name does not contain "brand" |
