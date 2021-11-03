@@ -153,7 +153,22 @@
 |direct/none |default |
 
 ### View Settings
-* Ex
+|Setting|Value|
+|-|-|
+|View ID|25917032|
+|View Name|All Website Data - MAIN|
+|Website's URL|www.nickisdiapers.com|
+|User-ID Reports|Disabled|
+|Time zone country or territory|United States - GMT-04:00 - New York Time|
+|Default Page|Not Set|
+|Exclude URL Query Parameters|wickedsource, wickedid, _ke, wtm, avad, fbclid, glcid, wtm_term,  MSCLKID, wtm_campaign, WTM,  WickedSource, WickedID, WV, Currency, Variant, wv, wbraid, ad_id, utm_creative, linkingParam, redirect, discount|
+|Currency displayed as|USD|
+|Bot Filtering|On|
+|Google Ads Account Linked|True|
+|Site Search Tracking|On|
+|Query Parameter|q|
+|Strip Query Parameters out of url|off|
+|Site Search Categories|off|
 
 ***
 
