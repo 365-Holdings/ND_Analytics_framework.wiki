@@ -17,12 +17,7 @@
 * Engagement - Incentivized Form
 
 ### Other Events
-* Scroll Report
- ** 10 percent
- ** 25 percent
- ** 50 percent
- ** 75 percent
- ** 90 percent
+* Scroll Report (10 percent, 25 percent, 50 percent, 75 percent, 90 percent)
 * Enquire Survey Shown
 * Enquire Survey Submitted
 
