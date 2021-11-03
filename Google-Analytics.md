@@ -7,16 +7,39 @@
 > Any and all updates should be tested in a test environment for at least one business week. 
 
 ### eCommerce Events
-* Ex
+* product detail view
+* add to cart
+* checkout step - dl_begin_checkout
+* purchase
 
 ### Lead Capture Events
-* Ex
+* Targeted Overlay
+* Engagement - Incentivized Form
 
 ### Other Events
-* Ex
+* Scroll Report
+- 10 percent
+- 25 percent
+- 50 percent
+- 75 percent
+- 90 percent
+* Enquire Survey Shown
+* Enquire Survey Submitted
 
-### Goals
-* Ex
+### eCommerce Goals
+* Viewed Product
+* Add to Cart
+* Start Checkout
+* Completed Checkout
+
+### Lead Capture Goals
+* Lead Capture Shown
+* Lead Capture Submitted
+
+### Other Goals
+* Scroll Depth
+* Enquire Survey Shown
+* Enquire Survey Completed
 
 ### Channel Mapping
 * Ex
