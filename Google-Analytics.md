@@ -43,10 +43,41 @@
 >> * Value = BLANK
 >> * Use event value as the goal value for the conversion = yes
 
-
 * Add to Cart
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Add to Cart
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = BLANK
+>> * Action = add to cart
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
+
 * Start Checkout
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Start Checkout
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = BLANK
+>> * Action = checkout step - dl_begin_checkout
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
+
 * Completed Checkout
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Complete Checkout
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = BLANK
+>> * Action = purchase
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
 
 ### Lead Capture Goals
 * Lead Capture Shown
