@@ -139,9 +139,18 @@
 * Enquire Survey Completed
 
 ### Channel Mapping
-| Channel Grouping | Rules |
+|Channel Grouping |Rules |
 |------------------|-------|
-| Paid Social.     | source = facebook & medium = CPM |
+| Paid Social     | source = facebook & medium = CPM |
+|Other Social |source=facebook, m.facebook.com , ticktock, etc. |
+|Paid Branded Search |source=google or bing and campaign name contains "brand" |
+|Paid Generic Search |source=google or bing and campaign name does not contain "brand" |
+|Organic Search |default |
+|Affiliate |source contains "avantlink" or "pepperjam" or "addshoppers" or medium contains "affiliate" or URL contains ?AFID or ?AFFID |
+|Broadcast Email |medium contains "campaign-email" |
+|Flow Email |medium contains "flow-email" |
+|SMS |source = postscript or medium=sms |
+|direct/none |default |
 
 ### View Settings
 * Ex
