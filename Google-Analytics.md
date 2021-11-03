@@ -116,6 +116,25 @@
 >> * Label = BLANK
 >> * Value = BLANK
 >> * Use event value as the goal value for the conversion = yes
+
+* Behavior > 5 Pageviews
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Behavior > 5 Pageviews
+>> * Goal Type = Pages/Screens per session
+> * Goal Detail
+>> * Pages/Screens per session > 5
+>> * Assign a monetary value to conversion = off
+
+* Behavior > 3 minutes
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Behavior > 3 minutes
+>> * Goal Type = Duration
+> * Goal Detail
+>> * Duration greater than 0 hours 3 minutes and 0 seconds
+>> * Assign a monetary value to conversion = off
+
 * Enquire Survey Shown
 * Enquire Survey Completed
 
