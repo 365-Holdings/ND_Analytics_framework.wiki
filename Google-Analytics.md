@@ -33,10 +33,10 @@
 ### eCommerce Goals
 * Viewed Product
 > Goal Setup = Custom
-> Goal Description
+Goal Description
 > * Name = Viewed Product
 > * Goal Type = Event
-> Goal Details
+Goal Details
 > * Category = BLANK
 > * Action = product detailed view
 > * Label = BLANK
