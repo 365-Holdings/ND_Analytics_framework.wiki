@@ -6,7 +6,7 @@
 
 > Any and all updates should be tested in a test environment for at least one business week. 
 
-### eCommerce Events
+### eCommerce Events - elevar enhanced ecommerce
 * product detail view
 * add to cart
 * checkout step - dl_begin_checkout
