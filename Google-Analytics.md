@@ -32,6 +32,12 @@
 
 ### eCommerce Goals
 * Viewed Product
+> Goal Setup = Custom
+> Goal Description
+> * Name = Viewed Product
+> * Goal Type = Event
+
+
 * Add to Cart
 * Start Checkout
 * Completed Checkout
