@@ -167,8 +167,8 @@
 |Google Ads Account Linked|True|
 |Site Search Tracking|On|
 |Query Parameter|q|
-|Strip Query Parameters out of url|off|
-|Site Search Categories|off|
+|Strip Query Parameters out of url|Off|
+|Site Search Categories|Off|
 
 ***
 
