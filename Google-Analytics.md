@@ -139,7 +139,9 @@
 * Enquire Survey Completed
 
 ### Channel Mapping
-* Ex
+| Channel Grouping | Rules |
+|------------------|-------|
+| Paid Social.     | source = facebook & medium = CPM |
 
 ### View Settings
 * Ex
