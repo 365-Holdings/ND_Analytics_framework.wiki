@@ -36,6 +36,12 @@
 > Goal Description
 > * Name = Viewed Product
 > * Goal Type = Event
+> Goal Details
+> * Category = BLANK
+> * Action = product detailed view
+> * Label = BLANK
+> * Value = BLANK
+> * Use event value as the goal value for the conversion = yes
 
 
 * Add to Cart
