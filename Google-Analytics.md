@@ -34,7 +34,7 @@
 * Viewed Product
 > * Goal Setup = Custom
 > * Goal Description
-> : Name = Viewed Product
+>>> Name = Viewed Product
 > : Goal Type = Event
 > * Goal Detail
 > : Category = BLANK
