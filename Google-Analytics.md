@@ -25,8 +25,10 @@
 ### Other Events
 * Scroll Report (10 percent, 25 percent, 50 percent, 75 percent, 90 percent)
 > These events were created manually in GTM inside of the Scroll Report event category
-* Enquire Survey Shown
-* Enquire Survey Submitted
+* Enquire Survey Shown Placeholder
+> These events were created automatically via the enquire app
+* Enquire Survey Submitted Placeholder
+> These events were created automatically via the enquire app
 
 ### eCommerce Goals
 * Viewed Product
