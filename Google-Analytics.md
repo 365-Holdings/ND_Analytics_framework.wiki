@@ -106,6 +106,16 @@
 
 ### Other Goals
 * Scroll Depth
+> * Goal Setup = Custom
+> * Goal Description
+>> * Name = Behavior > Scroll Depth
+>> * Goal Type = Event
+> * Goal Detail
+>> * Category = Scroll Report
+>> * Action begins with 50
+>> * Label = BLANK
+>> * Value = BLANK
+>> * Use event value as the goal value for the conversion = yes
 * Enquire Survey Shown
 * Enquire Survey Completed
 
