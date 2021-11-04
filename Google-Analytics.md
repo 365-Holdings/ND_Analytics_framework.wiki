@@ -117,26 +117,29 @@
 >> * Value = BLANK
 >> * Use event value as the goal value for the conversion = yes
 
-* Behavior > 5 Pageviews
+* Behavior > Pageviews
 > * Goal Setup = Custom
 > * Goal Description
->> * Name = Behavior > 5 Pageviews
+>> * Name = Behavior > 3 Pageviews
 >> * Goal Type = Pages/Screens per session
 > * Goal Detail
->> * Pages/Screens per session > 5
+>> * Pages/Screens per session > 2
 >> * Assign a monetary value to conversion = off
 
-* Behavior > 3 minutes
+* Behavior > Time
 > * Goal Setup = Custom
 > * Goal Description
->> * Name = Behavior > 3 minutes
+>> * Name = Behavior > 90 Seconds
 >> * Goal Type = Duration
 > * Goal Detail
->> * Duration greater than 0 hours 3 minutes and 0 seconds
+>> * Duration greater than 0 hours 1 minute(s) and 29 seconds
 >> * Assign a monetary value to conversion = off
 
 * Enquire Survey Shown
+>> * NOT DONE!!!!!!
+
 * Enquire Survey Completed
+>> * NOT DONE!!!!!!
 
 ### Channel Mapping
 |Channel Grouping |Rules |
