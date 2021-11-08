@@ -139,8 +139,7 @@
 |Click - Buy Now|All Elements|Click Element matches CSS selector divclass=shopify-payment-button|0|
 |Click - GA Event - cart page - buttons - Click Text|All Elements|Click Element matches CSS selector .has-no-side-gutter, .has-no-side gutter Page Path equals cart|1|
 |Click - GA Event - collection page - filter - Click Text|All Elements|Click Element matches CSS selector .sort_container, .sort_container Page URL matches RegEx (ignore case) collections|1|
-|Click - GA Event - collection page - pagination - Click Text|All Elements|Click Element matches CSS selector .container--pagination > .one-whole, .container--pagination > .one-whole 
-Page URL matches RegEx (ignore case) collections|1|
+|Click - GA Event - collection page - pagination - Click Text|All Elements|Click Element matches CSS selector .container--pagination > .one-whole, .container--pagination > .one-whole Page URL matches RegEx (ignore case) collections|1|
 |Click - GA Event - email signup - footer email signup|All Elements|Click Element matches CSS selector .control > .button, .control > .button |1|
 |Click - GA Event - global - mini cart checkbox - Click Text|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos, .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos |1|
 |Click - GA Event - home page - are cloth diapers for you - Click URL|All Elements|Click Element matches CSS selector .buttons > .button, .buttons > .button Page Path equals |1|
@@ -181,8 +180,7 @@ Page URL matches RegEx (ignore case) collections|1|
 |Event - view_item_list|Custom Event|-|3|
 |Exception Event - Purchase Thank You Page|Custom Event|Page URL matches RegEx (ignore case) thank_you|thank-you|order|1|
 |Form - CCPA Out-Out|Form Submission|NEEDS UPDATING - JS - CCPA Opt-Out Selected equals true|0|
-|Form - Email Signup - Customer ID known|Form Submission|Form ID equals newsletter_form
-dlv - Customer ID does not equal undefined|1|
+|Form - Email Signup - Customer ID known|Form Submission|Form ID equals newsletter_form dlv - Customer ID does not equal undefined|1|
 |Form Trigger - GA Event - email signup - customer create account - Click Text|Form Submission|Form Element matches CSS selector #create_customer, #create_customer Page Path equals accountregister|1|
 |Form Trigger - GA Event - email signup - customer login - Click Text|Form Submission|Form Element matches CSS selector #customer_login, #customer_login Page Path equals accountlogin|1|
 |GA4 Events - Facebook|Custom Event|-|0|
