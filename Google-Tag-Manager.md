@@ -136,7 +136,7 @@
 |00 - NEEDS UPDATING AFTER IMPORT - Form - CCPA Out-Out|Form Submission|00 - UPDATE AFTER IMPORT - JS - CCPA Opt-Out Selected equals true|0|
 |All Events|Custom Event|-|1|
 |All Pages - Window Loaded|Window Loaded|-|5|
-|Click - Buy Now|All Elements|Click Element matches CSS selector div[class=shopify-payment-button] |0|
+|Click - Buy Now|All Elements|Click Element matches CSS selector divclass=shopify-payment-button |0|
 "|Click - GA Event - cart page - buttons - Click Text|All Elements|Click Element matches CSS selector .has-no-side-gutter, .has-no-side-gutter 
 Page Path equals cart|1|"
 "|Click - GA Event - collection page - filter - Click Text|All Elements|Click Element matches CSS selector .sort_container, .sort_container 
@@ -144,7 +144,7 @@ Page URL matches RegEx (ignore case) collections|1|"
 "|Click - GA Event - collection page - pagination - Click Text|All Elements|Click Element matches CSS selector .container--pagination > .one-whole, .container--pagination > .one-whole 
 Page URL matches RegEx (ignore case) collections|1|"
 |Click - GA Event - email signup - footer email signup|All Elements|Click Element matches CSS selector .control > .button, .control > .button |1|
-|Click - GA Event - global - mini cart checkbox - Click Text|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > [data-ajax-cart-content=''] > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos, .product >  > .ajax-cart > [data-ajax-cart-content=''] > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos |1|
+|Click - GA Event - global - mini cart checkbox - Click Text|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos, .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__tos-checkbox > .tos |1|
 "|Click - GA Event - home page - are cloth diapers for you - Click URL|All Elements|Click Element matches CSS selector .buttons > .button, .buttons > .button 
 Page Path equals |1|"
 "|Click - GA Event - home page - cloth diaper best sellers - Click URL|All Elements|Click Element matches CSS selector #shopify-section-1557847268708, #shopify-section-1557847268708 
@@ -158,7 +158,7 @@ Page Path equals |1|"
 |Click - GA Event - navigation - footer nav - Click Text|All Elements|Click Element matches CSS selector .footer__content > .container, .footer__content > .container |1|
 |Click - GA Event - navigation - main nav - Click Text|All Elements|Click Element matches CSS selector .header__menu-items, .header__menu-items |1|
 |Click - GA Event - navigation - mini cart|All Elements|Click Element matches CSS selector .header__icons > .header-cart, .header__icons > .header-cart |1|
-|Click - GA Event - navigation - mini cart buttons - Click Text|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > [data-ajax-cart-content=''] > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__button-wrapper, .product >  > .ajax-cart > [data-ajax-cart-content=''] > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__button-wrapper |1|
+|Click - GA Event - navigation - mini cart buttons - Click Text|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__button-wrapper, .product >  > .ajax-cart > data-ajax-cart-content='' > .ajax-cart__form > .ajax-cart__details-wrapper > .ajax-cart__button-wrapper |1|
 |Click - GA Event - navigation - mini cart close|All Elements|Click Element matches CSS selector .product >  > .ajax-cart > .ajax-cart__close-icon, .product >  > .ajax-cart > .ajax-cart__close-icon |1|
 |Click - GA Event - navigation - show nav|All Elements|Click Element matches CSS selector .header__open-menu, .header__open-menu |1|
 |Click - GA Event - navigation - top nav - Click URL|All Elements|Click Element matches CSS selector #keyboard-nav-1 > .section, #keyboard-nav-1 > .section |1|
