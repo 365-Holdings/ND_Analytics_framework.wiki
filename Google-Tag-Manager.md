@@ -6,7 +6,7 @@
 ### Containers
 
 * Nicki's Diapers
-> * Client container
+> * Client container. Documentation is for this container.
 * Server Side Container
 > * The Server containers initial setup is handled by Elevar.
 
