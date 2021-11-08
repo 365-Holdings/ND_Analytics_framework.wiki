@@ -69,8 +69,15 @@
 
 |Tag Names |Firing Triggers |Conversion ID |Conversion Label |Conversion Value |Enable Conversion Linking |Cookie Prefix |Other
 |--|-|-|-|-|-|-|-|
-|Google Ads Conversion Tracking Tag 28|Custom Event 1001|1011819768|IUyCCIjSmgIQ-Mm84gM|{{Data Layer Var - transactionTotal 1008}}|TRUE|_gcl|
-|Google Ads Remarketing Tag 15|Page View 1002|933633792|3m76COiVvwcQgL6YvQM|N/A|N/A|N/A
+|Google Ads Remarketing - Purchase|Event - purchase|-|-|-|-|-|-|
+|Google Ads Remarketing - Pageview|All Pages - Window Loaded|-|-|-|-|-|-|
+|Google Ads Remarketing - View Item List|Event - view_item_list|-|-|-|-|-|-|
+|Google Ads Remarketing - Search Results|Event - search_results|-|-|-|-|-|-|
+|Google Ads Remarketing - Add to Cart|Event - add_to_cart|-|-|-|-|-|-|
+|Google Ads Remarketing - Cart Page|Event - view_cart|-|-|-|-|-|-|
+|Google Ads Remarketing - View Item|Event - view_item|-|-|-|-|-|-|
+|Google Ads - Add to Cart Conversion|Event - add_to_cart|-|-|-|-|-|-|
+|Google Ads Conversion - Purchase|Event - purchase|-|-|-|-|-|-|
 
 ##### Universal Analytics Tags
 
