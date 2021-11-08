@@ -140,7 +140,7 @@
 |Click - GA Event - cart page - buttons - Click Text|All Elements|Click Element matches CSS selector .has-no-side-gutter, .has-no-side-gutter 
 Page Path equals cart|1|
 |Click - GA Event - collection page - filter - Click Text|All Elements|Click Element matches CSS selector .sort_container, .sort_container 
-Page URL matches RegEx (ignore case) collections|1|"
+Page URL matches RegEx (ignore case) collections|1|
 |Click - GA Event - collection page - pagination - Click Text|All Elements|Click Element matches CSS selector .container--pagination > .one-whole, .container--pagination > .one-whole 
 Page URL matches RegEx (ignore case) collections|1|
 |Click - GA Event - email signup - footer email signup|All Elements|Click Element matches CSS selector .control > .button, .control > .button |1|
