@@ -189,7 +189,7 @@
 |Pageview - Cart Page|Window Loaded|Page Path matches RegEx cart|0|
 |Pageview - Collections|Window Loaded|Page Path matches RegEx (ignore case) \collections\Page Path does not match RegEx (ignore case) products|0|
 |Pageview - Initiate Checkout|Window Loaded|Page Path does not match RegEx (ignore case) checkouts.\thank_you|shipping|paymentPage URL contains checkout|0|
-|Pageview - Products|Window Loaded|Page Path matches RegEx (ignore case) \products\|0|
+|Pageview - Products|Window Loaded|Page Path matches RegEx (ignore case) products|0|
 |Pageview - Thank You Page|Window Loaded|Page Path matches RegEx order|thanks|thank_you|thank-you|1|
 |Scroll Depth - 10,25,50,75,90|Scroll Depth|-|1|
 |Timer - 10 Seconds|Timer|-|1|
