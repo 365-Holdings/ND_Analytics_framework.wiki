@@ -186,8 +186,8 @@
 |GA4 Events - Facebook|Custom Event|-|0|
 |Page View - GA Event - cart page - pageview|Page View|Page Path equals cart|1|
 |Page View - GA Event - collection page - pageview|Page View|Page URL matches RegEx (ignore case) collections|1|
-|Pageview - Cart Page|Window Loaded|Page Path matches RegEx \cart|0|
-|Pageview - Collections|Window Loaded|Page Path matches RegEx (ignore case) \collections\Page Path does not match RegEx (ignore case) \products\|0|
+|Pageview - Cart Page|Window Loaded|Page Path matches RegEx cart|0|
+|Pageview - Collections|Window Loaded|Page Path matches RegEx (ignore case) \collections\Page Path does not match RegEx (ignore case) products|0|
 |Pageview - Initiate Checkout|Window Loaded|Page Path does not match RegEx (ignore case) checkouts.\thank_you|shipping|paymentPage URL contains checkout|0|
 |Pageview - Products|Window Loaded|Page Path matches RegEx (ignore case) \products\|0|
 |Pageview - Thank You Page|Window Loaded|Page Path matches RegEx order|thanks|thank_you|thank-you|1|
