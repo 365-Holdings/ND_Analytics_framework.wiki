@@ -51,7 +51,7 @@
 |Facebook - PageView|Event - user_data|-|-
 |Facebook - Initiate Checkout|Event - begin_checkout|-|-
 |Facebook - Search|Event - search_results|-|-
-|Facebook - Email Signup|*Update After Importing* Event - subscribe|-|-
+|Facebook - Email Signup|Update After Importing Event - subscribe|-|-
 |Facebook - Product View|Event - view_item|-|-
 |Facebook - Add Payment Info|Event - add_payment_info|-|-
 |Wicked Reports|All Pages|-|-
