@@ -44,6 +44,7 @@
 >Fire once per event
 
 |Tag Names |Firing Triggers |Exceptions |Other
+|--|-|-|-
 |Facebook - EnquireLabs|EnquireLabs - Response|-|-
 |Facebook - Purchase|Event - purchase|-|-
 |Facebook - Sitewide Pixel|All PagesExceptions:Exception Event - Purchase Thank You Page|-|-
