@@ -44,22 +44,22 @@
 >Fire once per event
 
 |Tag Names |Firing Triggers |Exceptions |Other
-|Facebook - EnquireLabs|EnquireLabs - Response|-|-|
-|Facebook - Purchase|Event - purchase|-|-|
-|Facebook - Sitewide Pixel|All PagesExceptions:Exception Event - Purchase Thank You Page|-|-|
-|Facebook - Add to Cart|Event - add_to_cart|-|-|
-|Facebook - PageView|Event - user_data|-|-|
-|Facebook - Initiate Checkout|Event - begin_checkout|-|-|
-|Facebook - Search|Event - search_results|-|-|
-|Facebook - Email Signup|*Update After Importing* Event - subscribe|-|-|
-|Facebook - Product View|Event - view_item|-|-|
-|Facebook - Add Payment Info|Event - add_payment_info|-|-|
-|Wicked Reports|All Pages|-|-|
-|Klaviyo - Form Submission Listener|All Pages|-|-|
-|Hotjar Attributes - Login|Event - user_data|-|-|
-|Segmetrics|All Pages - Window Loaded|-|-|
-|Hotjar Attributes - Purchase|Event - purchase|-|-|
-|Hotjar Attributes - Email Signup|Form - Email Signup - Customer ID known|-|-|
+|Facebook - EnquireLabs|EnquireLabs - Response|-|-
+|Facebook - Purchase|Event - purchase|-|-
+|Facebook - Sitewide Pixel|All PagesExceptions:Exception Event - Purchase Thank You Page|-|-
+|Facebook - Add to Cart|Event - add_to_cart|-|-
+|Facebook - PageView|Event - user_data|-|-
+|Facebook - Initiate Checkout|Event - begin_checkout|-|-
+|Facebook - Search|Event - search_results|-|-
+|Facebook - Email Signup|*Update After Importing* Event - subscribe|-|-
+|Facebook - Product View|Event - view_item|-|-
+|Facebook - Add Payment Info|Event - add_payment_info|-|-
+|Wicked Reports|All Pages|-|-
+|Klaviyo - Form Submission Listener|All Pages|-|-
+|Hotjar Attributes - Login|Event - user_data|-|-
+|Segmetrics|All Pages - Window Loaded|-|-
+|Hotjar Attributes - Purchase|Event - purchase|-|-
+|Hotjar Attributes - Email Signup|Form - Email Signup - Customer ID known|-|-
 
 ##### Google Ads Conversion Tracking Tags
 >* Fire once per event
